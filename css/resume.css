@@ -18,14 +18,15 @@
 .role-list { margin: 1.15rem 0 1.5rem; border-left: 2px solid #bdc9f2; padding-left: 1rem; }
 .resume-position { line-height: 1.5; gap: .1rem 1rem; font-size: 1rem; }
 .resume-position + .resume-position { margin-top: .32rem; }
+.resume-position h3 { text-wrap: initial; }
 .resume-position .date { font-variant-numeric: tabular-nums; text-wrap: nowrap; font-size: .93rem; }
 .cmu h4 { margin: 1.45rem 0 .45rem; }
 .cmu ul { padding-left: 1.2rem; margin: 0; }
 .cmu li { padding-left: .16rem; line-height: 1.52; }
 .cmu li::marker { color: var(--accent); font-size: .87em; }
-.earlier { margin-top: 2rem; }
-.earlier > h3 { margin-bottom: 1.1rem; }
+.earlier .resume-position h3 { font-size: 1.075rem; letter-spacing: -.01em; }
 .resume-body article + article { margin-top: 1.35rem; }
+.venue { white-space: nowrap; }
 .work-refs { margin-top: .6rem; font-size: .98rem; }
 .skill-list > div { display: grid; grid-template-columns: 10.3rem 1fr; align-items: baseline; gap: .1rem 1rem; font-size: 1rem; line-height: 1.45; }
 .skill-list > div + div { margin-top: .64rem; }
@@ -33,13 +34,17 @@
 .skill-list dd { margin: 0; }
 @media screen and (max-width: 750px) {
   .resume-header { display: block; }
+  .resume-header p { margin-top: .55rem; }
+  .role-list { margin: .8rem 0 1rem; padding-left: .75rem; }
+  .cmu h4 { margin-top: 1.15rem; }
+  .resume-body h2 { margin-bottom: .9rem; }
   .resume-main .print-button { display: none; }
   .resume-contact .all-work { display: none; }
   .resume-nav { gap: .5rem 1rem; }
   .print-button { margin-top: 1rem; }
-  .resume-position { flex-direction: column; }
+  .resume-position { flex-direction: column; line-height: 1.35; }
   .resume-position .date { align-self: start; font-size: .87rem; }
-  .resume-position + .resume-position { margin-top: .8rem; }
+  .resume-position + .resume-position { margin-top: .58rem; }
   .skill-list > div { grid-template-columns: 1fr; }
   .skill-list > div + div { margin-top: .95rem; }
   .resume-contact, .resume-nav, .work-refs { font-size: .94rem; }
@@ -48,8 +53,8 @@
   .resume-header p:first-of-type { font-size: 1.13rem; }
   .resume-contact { margin-block: 1rem 1.1rem; gap: .6rem 1rem; }
   .resume-main .resume-nav a { font-size: .9rem; }
-  .resume-main { padding-block: 1.6rem; }
-  .resume-body section { padding-block: 1.5rem; }
+  .resume-main { padding-block: 1.15rem; }
+  .resume-body section { padding-block: 1.1rem; }
 }
 @media print {
   @page { margin: 14mm 15mm; }
@@ -58,15 +63,15 @@
   .resume-main .resume-header h1 { font-size: 23pt; }
   .resume-header div p:first-of-type, .resume-header div p + p { font-size: 11pt; margin-top: 2pt; }
   .resume-contact { font-size: 9.5pt; margin-block: 5pt 10pt; }
-  .resume-body section { padding-block: 8pt; }
+  .resume-body section { padding-block: 6pt; }
   .resume-body #experience { padding-block: 14pt 8pt; }
   .resume-body #education { padding-bottom: 0; }
-  .resume-body h2 { font-size: 15pt; margin-bottom: 9pt; }
+  .resume-body h2 { font-size: 15pt; margin-bottom: 7pt; }
   .resume-body h3 { font-size: 12pt; }
   .resume-body h4 { font-size: 11pt; }
   .resume-body article > p.unit, .resume-position .date { font-size: 9.5pt; }
   .resume-body article > p, .resume-body .resume-position, .resume-body li, .skill-list > div, .work-refs { font-size: 10pt; line-height: 1.32; }
-  .resume-body article > p, .work-refs { margin-top: 4pt; }
+  .resume-body article > p, .work-refs { margin-top: 2.5pt; }
   .role-list { padding-left: 8pt; margin: 7pt 0 9pt; }
   .resume-position + .resume-position { margin-top: 1pt; }
   .resume-body li + li { margin-top: 5pt; }
@@ -74,14 +79,14 @@
   .resume-body .cmu li + li { margin-top: 6.5pt; }
   .cmu h4 { margin-block: 14pt 5pt; }
   .cmu .resume-position + .resume-position { margin-top: 3pt; }
-  .resume-body article + article { margin-top: 10pt; }
-  .earlier { margin-top: 0; break-before: page; }
+  .resume-body article + article { margin-top: 7.5pt; }
+  .resume-body #research { break-before: page; border-top: none; padding-top: 0; }
   .resume-position { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
   .resume-position :first-child { text-wrap: initial; }
-  .earlier > h3 { margin-bottom: 9pt; }
+  .earlier .resume-position h3 { font-size: 11pt; }
   .earlier article > p { margin-top: 1pt; }
   .skill-list > div { grid-template-columns: 100pt 1fr; }
-  .skill-list > div + div { margin-top: 5pt; }
+  .skill-list > div + div { margin-top: 4pt; }
   .resume-body .cmu { break-inside: auto; }
   .cmu li, .skill-list > div, .resume-position, .role-list { break-inside: avoid; }
   .work-refs a, .resume-body li a { text-decoration: underline; text-decoration-thickness: .5pt; }
