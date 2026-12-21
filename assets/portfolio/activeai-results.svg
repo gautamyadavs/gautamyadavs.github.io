@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 324" width="480" height="324" role="img" aria-labelledby="title desc">
+<title id="title">ActiveAI · Language model lesson</title>
+<desc id="desc">Median post-test scores on a scale of 0 to 100 percent. Guided practice, 70.6 percent. Comparison group, 58.8 percent. Source: ActiveAI, EC-TEL 2024, Table 2.</desc>
+<g font-family="Arial, sans-serif" fill="#20283b">
+<text x="19" y="36" fill="#3455c6" font-size="15.2" font-weight="bold" letter-spacing="1.65">ACTIVEAI  /  CLASSROOM STUDY</text>
+<text x="19" y="77" font-size="26" font-weight="bold" letter-spacing="-.6">Median post-test scores</text>
+<text x="19" y="105" font-size="18.5" fill="#525d73">Next-word prediction and temperature</text>
+<g font-size="19">
+ <text x="19" y="157">Guided practice (n = 61)</text><text x="461" y="157" text-anchor="end" font-weight="bold" fill="#2847b3">70.6%</text>
+ <rect x="19" y="170" width="442" height="17" rx="4" fill="#e1e6ef"/><rect x="19" y="170" width="312.0078" height="17" rx="4" fill="#3455c6"/>
+ <text x="19" y="231">Comparison group (n = 54)</text><text x="461" y="231" text-anchor="end" font-weight="bold">58.8%</text>
+ <rect x="19" y="244" width="442" height="17" rx="4" fill="#e1e6ef"/><rect x="19" y="244" width="259.9844" height="17" rx="4" fill="#67758e"/>
+</g>
+<g font-size="16" fill="#525d73"><text x="19" y="298">0%</text><text x="240" y="298" text-anchor="middle">EC-TEL 2024 · Table 2</text><text x="461" y="298" text-anchor="end">100%</text></g>
+</g></svg>

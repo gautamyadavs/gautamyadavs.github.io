@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ActiveAI — Gautam Yadav</title>
+  <meta name="description" content="How I helped build an AI literacy tutor and what our classroom study found about guided practice and feedback.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../assets/portfolio/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/portfolio.css">
+  <script src="../js/portfolio.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="wordmark" href="../index.html" aria-label="Gautam Yadav, home">gautam.</a>
+    <div class="nav-links">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../resume.html">Résumé</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="case-main wrap">
+<a class="back-link" href="../index.html#work">Back to selected work</a>
+<header class="case-hero">
+  <p class="label">AI literacy · Learning engineering · EC-TEL 2024</p>
+  <h1>ActiveAI</h1>
+  <p class="lede">Can students explain why the same prompt produces different answers? I co-developed an AI literacy tutor that lets students change a language model’s settings and compare its responses.</p>
+  <div class="actions"><a class="button primary" href="https://app.active-ai.io/">Explore ActiveAI</a><a href="https://wumuzhe.com/paper/active-ai-ectel24.pdf">Read the study (PDF)</a></div>
+</header>
+<dl class="case-facts">
+  <div><dt>My role</dt><dd>Tutor co-developer and study co-author</dd></div>
+  <div><dt>Classroom study</dt><dd>171 eighth graders in Taiwan</dd></div>
+  <div><dt>What we tested</dt><dd>Practice questions, hints and explanatory feedback</dd></div>
+</dl>
+<div class="case-layout">
+  <nav class="case-nav" aria-label="On this page"><p>On this page</p>
+    <ul><li><a href="#activity">Inside the lesson</a></li><li><a href="#study">Study design</a></li><li><a href="#results">Results</a></li><li><a href="#reasoning">Student reasoning</a></li></ul>
+  </nav>
+  <div class="case-body">
+    <section id="activity"><h2>Inside the lesson</h2>
+      <p>Imagine choosing a chatbot setting for two tasks. You want a surprising plot twist for a film script, then help gathering facts for a biology project. Would you use the same setting for both?</p>
+      <p>In the lesson we studied, students moved a temperature slider and watched the chatbot complete a sentence. Color showed how likely each word was. At higher temperatures, students could see less predictable words appear more often.</p>
+      <p>Students then chose settings for different writing tasks, compared the outputs and received feedback on their choices. The goal was to explain how temperature affects word choice. Even at a low temperature, a model can give a consistent answer that is factually wrong.</p>
+    </section>
+    <section id="study"><h2>What did guided practice add?</h2>
+      <p>Both groups used the same text and interactive AI tools. One version also included practice questions with hints and feedback explaining the answers.</p>
+      <p>We randomly assigned students to groups. Each student used guided practice in one lesson and the comparison version in the other. We analyzed each lesson separately, including students who completed both its pre-test and post-test.</p>
+    </section>
+    <section id="results"><h2>Two lessons, different results</h2>
+      <p><strong>Next-word prediction and temperature.</strong> Of the 115 students with complete scores, the 61 who received guided practice scored higher on the post-test than the 54 in the comparison group (<i>p</i> = .023).</p>
+      <figure><img src="../assets/portfolio/activeai-results.svg" width="480" height="324" alt="Median scores on the language model post-test were 70.6% with guided practice and 58.8% in the comparison group." loading="lazy"><figcaption>Median post-test scores, rounded to one decimal place. <a href="https://wumuzhe.com/paper/active-ai-ectel24.pdf#page=9">See Table 2 in the paper</a>.</figcaption></figure>
+      <p><strong>Image classification and bias.</strong> Among the 99 students with complete scores for this lesson, we found no statistically significant difference in post-test scores between groups (<i>p</i> = .608).</p>
+    </section>
+    <section id="reasoning"><h2>What a correct answer can hide</h2>
+      <p>In a separate think-aloud study, we asked eight students to talk through their choices. One student correctly picked color, shape and size as features a model could use to classify fruit. Their explanation was that a person could easily recognize those features.</p>
+      <p>That answer left a question open. Did the student understand which information was available to a model trained on images?</p>
+      <div class="case-note"><p><strong>What I took from the study</strong></p><p>When I review an assessment, I look for ways a student could get the right answer while holding on to a misconception. In this case, asking students to explain their choices revealed what the score alone had missed.</p></div>
+      <p><a href="https://doi.org/10.1007/978-3-031-72315-5_31">ActiveAI, EC-TEL 2024</a> · Ying-Jui Tseng, Gautam Yadav and colleagues.</p>
+    </section>
+  </div>
+</div>
+<nav class="next-project" aria-label="Project navigation"><a href="../index.html#work">All selected work</a><a href="author-your-first-skill.html">Next project · Author Your First Skill</a></nav>
+</main>
+<footer class="site-footer wrap">
+  <p>© <span data-year>2026</span> Gautam Yadav</p>
+  <a href="mailto:gyadav@andrew.cmu.edu">Get in touch</a>
+  <a href="#main">Back to top</a>
+</footer>
+</body>
+</html>
