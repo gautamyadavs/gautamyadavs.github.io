@@ -1,0 +1,58 @@
+# Gautam Yadav — Learning Design, Learning Sciences & Publications
+
+> Portfolio and open publication archive of Gautam Yadav, Assistant Director of Learning Sciences at Carnegie Mellon University (ORCID: https://orcid.org/0000-0002-9247-1920).
+
+## Primary Pages
+
+- [Portfolio Home](https://gautamyadavs.github.io/): Selected learning engineering work, research highlights, and background.
+- [Publications Archive](https://gautamyadavs.github.io/publications.html): Complete list of peer-reviewed papers and preprints with direct open-access PDFs, accepted manuscripts, DOIs, and repository links.
+- [Structured Publications JSON](https://gautamyadavs.github.io/publications.json): Machine-readable metadata and direct PDF links for all publications.
+- [Résumé](https://gautamyadavs.github.io/resume.html): Experience, curriculum leadership, learning analytics, and education.
+- [Google Scholar](https://scholar.google.com/citations?user=L8-oZuQAAAAJ)
+- [ResearchGate](https://www.researchgate.net/profile/Gautam-Yadav-5)
+
+## Peer-Reviewed Papers (Direct Legal Links)
+
+- **ActiveAI: The Effectiveness of an Interactive Tutoring System in Developing K-12 AI Literacy** (EC-TEL 2024, Springer LNCS 15159, pp. 452–467)
+  - Accepted Manuscript PDF: https://gautamyadavs.github.io/papers/tseng-2024-activeai-ectel-aam.pdf
+  - Official DOI: https://doi.org/10.1007/978-3-031-72315-5_31
+  - Case Study: https://gautamyadavs.github.io/work/activeai.html
+- **Curio: Enhancing STEM Online Video Learning Experience Through Integrated, Just-in-Time Help-Seeking** (EC-TEL 2024, Springer LNCS 15159, pp. 437–451)
+  - Accepted Manuscript PDF: https://gautamyadavs.github.io/papers/tseng-2024-curio-ectel-aam.pdf
+  - Official DOI: https://doi.org/10.1007/978-3-031-72315-5_30
+- **Beyond Repetition: The Role of Varied Questioning and Feedback in Knowledge Generalization** (ACM L@S '24, pp. 451–455, CC BY 4.0)
+  - Open Access PDF: https://gautamyadavs.github.io/papers/yadav-2024-beyond-repetition-las.pdf
+  - Official DOI: https://doi.org/10.1145/3657604.3664688
+  - arXiv: https://arxiv.org/abs/2405.09655
+- **Contextualizing Problems to Student Interests at Scale in Intelligent Tutoring System Using Large Language Models** (AIED 2023 Workshop, CEUR-WS Vol. 3487, pp. 17–25, CC BY 4.0)
+  - Open Access PDF: https://gautamyadavs.github.io/papers/yadav-2023-contextualizing-problems-aied-llm.pdf
+  - Official CEUR-WS PDF: https://ceur-ws.org/Vol-3487/short3.pdf
+  - arXiv: https://arxiv.org/abs/2306.00190
+- **Curio: An On-Demand Help-Seeking System on iTextbooks for Accelerating Research on Educational Recommendation Algorithms** (iTextbooks@AIED 2023, CEUR-WS Vol. 3444, pp. 94–101, CC BY 4.0)
+  - Open Access PDF: https://gautamyadavs.github.io/papers/tseng-2023-curio-itextbooks-aied.pdf
+  - Official CEUR-WS PDF: https://ceur-ws.org/Vol-3444/itb23_s4p3.pdf
+- **Designing to Disrupt While Encountering Disruption: Engaging With the Unexpected in Educational Research and Practice** (ICLS 2023; includes "Remote classroom research toward equity during COVID-19")
+  - Official ISLS Repository (Free): https://repository.isls.org/handle/1/9989
+- **A Framework to Guide Educational Technology Studies in the Evolving Classroom Research Environment** (EC-TEL 2021, Springer LNCS 12884, pp. 207–220)
+  - Accepted Manuscript PDF: https://gautamyadavs.github.io/papers/nagashima-2021-framework-ectel-aam.pdf
+  - Official DOI: https://doi.org/10.1007/978-3-030-86436-1_16
+- **Rethinking Technology-based Educational Studies in the Evolving Classroom Environment: An Interview Study with US Teachers** (ICLS 2021)
+  - Official ISLS Repository (Free): https://repository.isls.org/handle/1/7628
+- **Using Anticipatory Diagrammatic Self-Explanation to Support Learning and Performance in Early Algebra** (ICLS 2021)
+  - Official ISLS Repository (Free): https://repository.isls.org/handle/1/7505
+  - Case Study: https://gautamyadavs.github.io/projects/equation.html
+- **An Interactive AVL-Tree Intelligent Tutoring System** (ACM India COMPUTE 2019 — Best Abstract Award)
+  - Code: https://github.com/gautamyadavs/AVLTree
+  - ResearchGate: https://www.researchgate.net/publication/339799582_An_interactive_AVL-Tree_Intelligent_Tutoring_System
+
+## Preprints
+
+- **KC-Kit: Refining Knowledge Components with Testable Natural-Language Rules** (arXiv:2612.21287, Dec 2026)
+  - PDF: https://gautamyadavs.github.io/papers/archebasov-2026-kc-kit-arxiv.pdf
+  - arXiv: https://arxiv.org/abs/2612.21287
+- **ActiveAI: Introducing AI Literacy for Middle School Learners with Goal-based Scenario Learning** (arXiv:2309.12337, Sep 2023)
+  - PDF: https://gautamyadavs.github.io/papers/tseng-2023-activeai-arxiv.pdf
+  - arXiv: https://arxiv.org/abs/2309.12337
+- **Scaling Evidence-based Instructional Design Expertise through Large Language Models** (arXiv:2306.01006, Jun 2023, CC BY-NC-SA 4.0)
+  - PDF: https://gautamyadavs.github.io/papers/yadav-2023-scaling-instructional-design-arxiv.pdf
+  - arXiv: https://arxiv.org/abs/2306.01006

@@ -5,7 +5,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = [
-    ROOT / 'index.html', ROOT / 'resume.html',
+    ROOT / 'index.html', ROOT / 'publications.html', ROOT / 'resume.html',
     *sorted((ROOT / 'work').glob('*.html')),
     ROOT / 'projects/equation.html', ROOT / 'projects/CTAT.html',
 ]

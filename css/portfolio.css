@@ -160,6 +160,16 @@ figcaption { font-size: var(--label); line-height: 1.5; margin-top: var(--space-
 .case-callout { background: var(--surface); padding: var(--space-3); margin-bottom: var(--space-4); }
 .project-links { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-3); }
 .eyebrow { font-size: var(--label); color: var(--muted); margin-bottom: var(--space-2); }
+.pub-list { list-style: none; padding: 0; margin: 0; max-width: 850px; }
+.pub-item { margin: 0; padding-block: var(--space-4); border-top: 1px solid var(--line); }
+.pub-item:first-child { border-top: 0; padding-top: 0; }
+.pub-item h3 { margin-top: var(--space-1); font-size: var(--project); }
+.pub-authors { margin-top: var(--space-1); font-size: 1rem; color: var(--muted); }
+.pub-authors strong { color: var(--ink); }
+.pub-summary { margin-top: var(--space-2); max-width: 65ch; font-size: 1rem; color: var(--muted); }
+.pub-links { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); margin-top: var(--space-2); }
+.pub-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; font-weight: 700; }
+.pub-notice { margin-top: var(--space-2); padding: var(--space-2) var(--space-3); background: var(--surface); border-left: 3px solid var(--line); font-size: var(--label); line-height: 1.5; color: var(--muted); max-width: 72ch; }
 
 @media (max-width: 800px) {
   .hero-copy { grid-column: span 9; }
