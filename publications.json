@@ -1,0 +1,258 @@
+{
+  "author": {
+    "name": "Gautam Yadav",
+    "role": "Assistant Director, Learning Sciences",
+    "affiliation": "Carnegie Mellon University",
+    "orcid": "https://orcid.org/0000-0002-9247-1920",
+    "website": "https://gautamyadavs.github.io/",
+    "publications_page": "https://gautamyadavs.github.io/publications.html",
+    "google_scholar": "https://scholar.google.com/citations?user=L8-oZuQAAAAJ",
+    "researchgate": "https://www.researchgate.net/profile/Gautam-Yadav-5",
+    "github": "https://github.com/gautamyadavs"
+  },
+  "publications": [
+    {
+      "id": "activeai-ectel-2024",
+      "type": "conference_paper",
+      "year": 2024,
+      "title": "ActiveAI: The Effectiveness of an Interactive Tutoring System in Developing K-12 AI Literacy",
+      "authors": [
+        "Ying-Jui Tseng",
+        "Gautam Yadav",
+        "Xinying Hou",
+        "Muzhe Wu",
+        "Yun-Shuo Chou",
+        "Claire Che Chen",
+        "Chia-Chia Wu",
+        "Shi-Gang Chen",
+        "Yi-Jo Lin",
+        "Guanze Liao",
+        "Kenneth R. Koedinger"
+      ],
+      "venue": "Proceedings of the 19th European Conference on Technology Enhanced Learning (EC-TEL 2024), Lecture Notes in Computer Science, vol. 15159, pp. 452-467, Springer, Cham",
+      "doi": "10.1007/978-3-031-72315-5_31",
+      "publisher_url": "https://doi.org/10.1007/978-3-031-72315-5_31",
+      "pdf_url": "https://gautamyadavs.github.io/papers/tseng-2024-activeai-ectel-aam.pdf",
+      "pdf_version": "Author Accepted Manuscript (post-peer-review, pre-copyedit)",
+      "license": "In Copyright (Springer Nature Accepted Manuscript)",
+      "researchgate_url": "https://www.researchgate.net/publication/383998435_ActiveAI_The_Effectiveness_of_an_Interactive_Tutoring_System_in_Developing_K-12_AI_Literacy",
+      "case_study_url": "https://gautamyadavs.github.io/work/activeai.html"
+    },
+    {
+      "id": "curio-ectel-2024",
+      "type": "conference_paper",
+      "year": 2024,
+      "title": "Curio: Enhancing STEM Online Video Learning Experience Through Integrated, Just-in-Time Help-Seeking",
+      "authors": [
+        "Ying-Jui Tseng",
+        "Yu-Hsin Lin",
+        "Gautam Yadav",
+        "Norman Bier",
+        "Vincent Aleven"
+      ],
+      "venue": "Proceedings of the 19th European Conference on Technology Enhanced Learning (EC-TEL 2024), Lecture Notes in Computer Science, vol. 15159, pp. 437-451, Springer, Cham",
+      "doi": "10.1007/978-3-031-72315-5_30",
+      "publisher_url": "https://doi.org/10.1007/978-3-031-72315-5_30",
+      "pdf_url": "https://gautamyadavs.github.io/papers/tseng-2024-curio-ectel-aam.pdf",
+      "pdf_version": "Author Accepted Manuscript (post-peer-review, pre-copyedit)",
+      "license": "In Copyright (Springer Nature Accepted Manuscript)",
+      "researchgate_url": "https://www.researchgate.net/publication/384002801_Curio_Enhancing_STEM_Online_Video_Learning_Experience_Through_Integrated_Just-in-Time_Help-Seeking"
+    },
+    {
+      "id": "beyond-repetition-las-2024",
+      "type": "conference_paper",
+      "year": 2024,
+      "title": "Beyond Repetition: The Role of Varied Questioning and Feedback in Knowledge Generalization",
+      "authors": [
+        "Gautam Yadav",
+        "Paulo F. Carvalho",
+        "Elizabeth A. McLaughlin",
+        "Kenneth R. Koedinger"
+      ],
+      "venue": "Proceedings of the Eleventh ACM Conference on Learning @ Scale (L@S '24), pp. 451-455, ACM",
+      "doi": "10.1145/3657604.3664688",
+      "publisher_url": "https://doi.org/10.1145/3657604.3664688",
+      "pdf_url": "https://gautamyadavs.github.io/papers/yadav-2024-beyond-repetition-las.pdf",
+      "pdf_version": "Version of Record (Open Access)",
+      "license": "CC BY 4.0",
+      "arxiv_url": "https://arxiv.org/abs/2405.09655",
+      "researchgate_url": "https://www.researchgate.net/publication/382280414_Beyond_Repetition_The_Role_of_Varied_Questioning_and_Feedback_in_Knowledge_Generalization"
+    },
+    {
+      "id": "contextualizing-problems-aied-2023",
+      "type": "workshop_paper",
+      "year": 2023,
+      "title": "Contextualizing Problems to Student Interests at Scale in Intelligent Tutoring System Using Large Language Models",
+      "authors": [
+        "Gautam Yadav",
+        "Ying-Jui Tseng",
+        "Xiaolin Ni"
+      ],
+      "venue": "Proceedings of the Workshop on Empowering Education with LLMs - the Next-Gen Interface and Content Generation (AIED 2023), CEUR Workshop Proceedings, vol. 3487, pp. 17-25",
+      "publisher_url": "https://ceur-ws.org/Vol-3487/short3.pdf",
+      "pdf_url": "https://gautamyadavs.github.io/papers/yadav-2023-contextualizing-problems-aied-llm.pdf",
+      "pdf_version": "Version of Record (Open Access)",
+      "license": "CC BY 4.0",
+      "arxiv_url": "https://arxiv.org/abs/2306.00190",
+      "researchgate_url": "https://www.researchgate.net/publication/419947175_Contextualizing_Problems_to_Student_Interests_at_Scale_in_Intelligent_Tutoring_System_Using_Large_Language_Models"
+    },
+    {
+      "id": "curio-itextbooks-aied-2023",
+      "type": "workshop_paper",
+      "year": 2023,
+      "title": "Curio: An On-Demand Help-Seeking System on iTextbooks for Accelerating Research on Educational Recommendation Algorithms",
+      "authors": [
+        "Ying-Jui Tseng",
+        "Yu-Hsin Lin",
+        "Gautam Yadav",
+        "Norman Bier",
+        "Vincent Aleven"
+      ],
+      "venue": "Proceedings of the Fifth International Workshop on Intelligent Textbooks (iTextbooks@AIED 2023), CEUR Workshop Proceedings, vol. 3444, pp. 94-101",
+      "publisher_url": "https://ceur-ws.org/Vol-3444/itb23_s4p3.pdf",
+      "pdf_url": "https://gautamyadavs.github.io/papers/tseng-2023-curio-itextbooks-aied.pdf",
+      "pdf_version": "Version of Record (Open Access)",
+      "license": "CC BY 4.0",
+      "researchgate_url": "https://www.researchgate.net/publication/419947838_Curio_An_On-Demand_Help-Seeking_System_on_iTextbooks_for_Accelerating_Research_on_Educational_Recommendation_Algorithms"
+    },
+    {
+      "id": "designing-to-disrupt-icls-2023",
+      "type": "conference_paper",
+      "year": 2023,
+      "title": "Designing to Disrupt While Encountering Disruption: Engaging With the Unexpected in Educational Research and Practice",
+      "authors": [
+        "Kristina M. Stamatis",
+        "Sherice N. Clarke",
+        "Joseph L. Polman",
+        "Tomohiro Nagashima",
+        "Gautam Yadav",
+        "Vincent Aleven"
+      ],
+      "venue": "Proceedings of the 17th International Conference of the Learning Sciences (ICLS 2023), International Society of the Learning Sciences",
+      "note": "Includes symposium contribution 'Remote classroom research toward equity during COVID-19' by Tomohiro Nagashima, Gautam Yadav, and Vincent Aleven.",
+      "publisher_url": "https://repository.isls.org/handle/1/9989",
+      "license": "ISLS Copyright (freely accessible via ISLS Repository)",
+      "researchgate_url": "https://www.researchgate.net/publication/378921833_Designing_to_Disrupt_While_Encountering_Disruption_Engaging_With_the_Unexpected_in_Educational_Research_and_Practice"
+    },
+    {
+      "id": "framework-ectel-2021",
+      "type": "conference_paper",
+      "year": 2021,
+      "title": "A Framework to Guide Educational Technology Studies in the Evolving Classroom Research Environment",
+      "authors": [
+        "Tomohiro Nagashima",
+        "Gautam Yadav",
+        "Vincent Aleven"
+      ],
+      "venue": "Proceedings of the 16th European Conference on Technology Enhanced Learning (EC-TEL 2021), Lecture Notes in Computer Science, vol. 12884, pp. 207-220, Springer, Cham",
+      "doi": "10.1007/978-3-030-86436-1_16",
+      "publisher_url": "https://doi.org/10.1007/978-3-030-86436-1_16",
+      "pdf_url": "https://gautamyadavs.github.io/papers/nagashima-2021-framework-ectel-aam.pdf",
+      "pdf_version": "Author Accepted Manuscript / preprint",
+      "license": "In Copyright (Springer Nature Accepted Manuscript)",
+      "researchgate_url": "https://www.researchgate.net/publication/354454699_A_Framework_to_Guide_Educational_Technology_Studies_in_the_Evolving_Classroom_Research_Environment"
+    },
+    {
+      "id": "rethinking-classroom-studies-icls-2021",
+      "type": "conference_paper",
+      "year": 2021,
+      "title": "Rethinking Technology-based Educational Studies in the Evolving Classroom Environment: An Interview Study with US Teachers",
+      "authors": [
+        "Tomohiro Nagashima",
+        "Gautam Yadav",
+        "Vincent Aleven"
+      ],
+      "venue": "Proceedings of the 15th International Conference of the Learning Sciences (ICLS 2021), International Society of the Learning Sciences",
+      "publisher_url": "https://repository.isls.org/handle/1/7628",
+      "license": "ISLS Copyright (freely accessible via ISLS Repository)",
+      "researchgate_url": "https://www.researchgate.net/publication/352331128_Rethinking_Technology-based_Educational_Studies_in_the_Evolving_Classroom_Environment_An_Interview_Study_with_US_Teachers"
+    },
+    {
+      "id": "anticipatory-diagrammatic-icls-2021",
+      "type": "conference_paper",
+      "year": 2021,
+      "title": "Using Anticipatory Diagrammatic Self-Explanation to Support Learning and Performance in Early Algebra",
+      "authors": [
+        "Tomohiro Nagashima",
+        "Anna N. Bartel",
+        "Gautam Yadav",
+        "Stephanie Tseng",
+        "Nicholas A. Vest",
+        "Elena M. Silla",
+        "Martha W. Alibali",
+        "Vincent Aleven"
+      ],
+      "venue": "Proceedings of the 15th International Conference of the Learning Sciences (ICLS 2021), International Society of the Learning Sciences",
+      "publisher_url": "https://repository.isls.org/handle/1/7505",
+      "license": "ISLS Copyright (freely accessible via ISLS Repository)",
+      "researchgate_url": "https://www.researchgate.net/publication/352330659_Using_Anticipatory_Diagrammatic_Self-explanation_to_Support_Learning_and_Performance_in_Early_Algebra",
+      "case_study_url": "https://gautamyadavs.github.io/projects/equation.html"
+    },
+    {
+      "id": "avl-tree-its-compute-2019",
+      "type": "conference_paper",
+      "year": 2019,
+      "title": "An Interactive AVL-Tree Intelligent Tutoring System",
+      "authors": [
+        "Arpit Jain",
+        "Gautam Yadav"
+      ],
+      "venue": "ACM India COMPUTE Conference (COMPUTE 2019) - Best Abstract Award",
+      "code_url": "https://github.com/gautamyadavs/AVLTree",
+      "researchgate_url": "https://www.researchgate.net/publication/339799582_An_interactive_AVL-Tree_Intelligent_Tutoring_System"
+    },
+    {
+      "id": "kc-kit-arxiv-2026",
+      "type": "preprint",
+      "year": 2026,
+      "title": "KC-Kit: Refining Knowledge Components with Testable Natural-Language Rules",
+      "authors": [
+        "Alex Archebasov",
+        "Eason Chen",
+        "Ayush Sehgal",
+        "Gautam Yadav",
+        "Ken Koedinger"
+      ],
+      "venue": "arXiv preprint arXiv:2612.21287",
+      "doi": "10.48550/arXiv.2612.21287",
+      "arxiv_url": "https://arxiv.org/abs/2612.21287",
+      "pdf_url": "https://gautamyadavs.github.io/papers/archebasov-2026-kc-kit-arxiv.pdf",
+      "pdf_version": "Preprint",
+      "license": "In Copyright (arXiv non-exclusive license)",
+      "researchgate_url": "https://www.researchgate.net/publication/419353564_KC-Kit_Refining_Knowledge_Components_with_Testable_Natural-Language_Rules"
+    },
+    {
+      "id": "activeai-arxiv-2023",
+      "type": "preprint",
+      "year": 2023,
+      "title": "ActiveAI: Introducing AI Literacy for Middle School Learners with Goal-based Scenario Learning",
+      "authors": [
+        "Ying-Jui Tseng",
+        "Gautam Yadav"
+      ],
+      "venue": "arXiv preprint arXiv:2309.12337",
+      "doi": "10.48550/arXiv.2309.12337",
+      "arxiv_url": "https://arxiv.org/abs/2309.12337",
+      "pdf_url": "https://gautamyadavs.github.io/papers/tseng-2023-activeai-arxiv.pdf",
+      "pdf_version": "Preprint",
+      "license": "In Copyright (arXiv non-exclusive license)",
+      "researchgate_url": "https://www.researchgate.net/publication/419947180_ActiveAI_Introducing_AI_Literacy_for_Middle_School_Learners_with_Goal-based_Scenario_Learning"
+    },
+    {
+      "id": "scaling-instructional-design-arxiv-2023",
+      "type": "preprint",
+      "year": 2023,
+      "title": "Scaling Evidence-based Instructional Design Expertise through Large Language Models",
+      "authors": [
+        "Gautam Yadav"
+      ],
+      "venue": "arXiv preprint arXiv:2306.01006",
+      "doi": "10.48550/arXiv.2306.01006",
+      "arxiv_url": "https://arxiv.org/abs/2306.01006",
+      "pdf_url": "https://gautamyadavs.github.io/papers/yadav-2023-scaling-instructional-design-arxiv.pdf",
+      "pdf_version": "Preprint",
+      "license": "CC BY-NC-SA 4.0",
+      "researchgate_url": "https://www.researchgate.net/publication/371290197_Scaling_Evidence-based_Instructional_Design_Expertise_through_Large_Language_Models"
+    }
+  ]
+}
