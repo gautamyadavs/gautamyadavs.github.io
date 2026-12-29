@@ -1,6 +1,34 @@
-# Gautam Yadav — Learning Design, Learning Sciences & Publications
+# Gautam Yadav — AI in Education, Learning Engineering & Publications
 
-> Portfolio and open publication archive of Gautam Yadav, Assistant Director of Learning Sciences at Carnegie Mellon University (ORCID: https://orcid.org/0000-0002-9247-1920).
+> Portfolio, advisory profile, and open publication archive of Gautam Yadav, Assistant Director of Learning Sciences at Carnegie Mellon University (Human-Computer Interaction Institute, School of Computer Science). ORCID: https://orcid.org/0000-0002-9247-1920
+
+## Consulting & Advisory Focus
+
+Gautam Yadav is open to **consulting and advisory engagements** with **EdTech companies, AI labs, and learning & development (L&D) organizations**.
+
+### Core Areas of Expertise
+- **AI in Education & Learning Strategy:** Translating learning science (transfer, feedback timing, mastery learning, adaptive help-seeking) into practical AI-powered educational products and curricula.
+- **Learning Engineering & Intelligent Tutoring Systems:** Designing, prototyping, and evaluating interactive tutors, hint/feedback scaffolding, misconception diagnosis, and authoring workflows (e.g., ActiveAI, CTAT, Algebra Equation Solving Tutor).
+- **AI Literacy & Technical Curriculum Design:** Building hands-on K–12, higher-ed, and professional learning programs on AI literacy, learning engineering, and agentic AI skills.
+- **Learning Analytics & Evidence-Based Evaluation:** Classroom and online A/B experimentation, knowledge component (KC) modeling, mixed-effects learning analysis, and AI-assisted assessment quality review and grading with human oversight.
+
+### Selected Track Record & Case Studies
+- [LearnLab Certificate Courses](https://gautamyadavs.github.io/work/learnlab.html): Led expansion of a 3-course pilot into 31 online certificate courses awarding 600+ certificates; analyzed 176,483 learner interactions across 19 revised courses where estimated cumulative mastery rose from 71% to 88%.
+- [ActiveAI](https://gautamyadavs.github.io/work/activeai.html): Co-developed an interactive K–12 AI literacy tutoring system and co-authored a controlled classroom study with 171 eighth graders (EC-TEL 2024).
+- [Author Your First Skill](https://gautamyadavs.github.io/work/author-your-first-skill.html): Designed and taught a workshop and interactive lesson helping professionals build, test, and iterate on AI agent skills.
+- [Algebra Equation Solving Tutor](https://gautamyadavs.github.io/projects/equation.html): Co-designed a diagram-based intelligent tutoring system evaluated in a randomized study with 108 students across two schools (ICLS 2021).
+- [Cognitive Tutor Authoring Tools (CTAT)](https://gautamyadavs.github.io/projects/CTAT.html): Conducted UX research and built web-based behavior-graph authoring interactions for educators creating intelligent tutors.
+- [MCQ Quality Coach](https://gautamyadavs.github.io/work/mcq-quality-coach.html): Open-source assessment review toolkit (skill, MCP server, and validator) checking multiple-choice items against 19 item-writing flaw criteria.
+
+### Contact & Profiles
+- Email: gyadav@andrew.cmu.edu
+- Portfolio: https://gautamyadavs.github.io/
+- Résumé: https://gautamyadavs.github.io/resume.html
+- LinkedIn: https://www.linkedin.com/in/gautamyadavs/
+- GitHub: https://github.com/gautamyadavs
+- Google Scholar: https://scholar.google.com/citations?user=L8-oZuQAAAAJ
+- ResearchGate: https://www.researchgate.net/profile/Gautam-Yadav-5
+- ORCID: https://orcid.org/0000-0002-9247-1920
 
 ## Primary Pages
 
@@ -8,8 +36,6 @@
 - [Publications Archive](https://gautamyadavs.github.io/publications.html): Complete list of peer-reviewed papers and preprints with direct open-access PDFs, accepted manuscripts, DOIs, and repository links.
 - [Structured Publications JSON](https://gautamyadavs.github.io/publications.json): Machine-readable metadata and direct PDF links for all publications.
 - [Résumé](https://gautamyadavs.github.io/resume.html): Experience, curriculum leadership, learning analytics, and education.
-- [Google Scholar](https://scholar.google.com/citations?user=L8-oZuQAAAAJ)
-- [ResearchGate](https://www.researchgate.net/profile/Gautam-Yadav-5)
 
 ## Peer-Reviewed Papers (Direct Legal Links)
 
